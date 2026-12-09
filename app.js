@@ -92,28 +92,28 @@ const products = [
 {
     name: "بدن من",
     price: 900000,
-    image: "image/Product-11.jpg",
+    image: "image/product-11.jpg",
     description: "سایز70×50  | چاپ UV",
     size: "50x70-uv"
 },
 {
     name: "محیط و مساحت اشکال هندسی",
     price: 900000,
-    image: "image/Product-12.jpg",
+    image: "image/product-12.jpg",
     description: "سایز70×50  | چاپ UV",
     size: "50x70-uv"
 },
 {
     name: "نقشه جهان",
     price: 900000,
-    image: "image/Product-13.jpg",
+    image: "image/product-13.jpg",
     description: "سایز70×50  | چاپ UV",
     size: "50x70-uv"
 },
 {
     name: "نقشه ایران",
     price: 900000,
-    image: "image/Product-14.jpg",
+    image: "image/product-14.jpg",
     description: "سایز70×50  | چاپ UV",
     size: "50x70-uv"
 },
