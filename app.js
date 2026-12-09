@@ -304,6 +304,12 @@ const products = [
     size: "other"
 }
 ];
+products.forEach(product => {
+    product.image = product.image
+        .replace(/^image\//, "")
+        .replace(/^Product-/, "product-")
+        .replace(/^product\.43\.jpg$/, "product-43.jpg");
+});
 if (productsGrid) {
     productsGrid.innerHTML = products.map((product, index) => `
   <article class="product-card" data-size="${product.size || (index < 14 ? "50x70" : "21x29")}">
