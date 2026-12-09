@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Shop | فروشگاه پیکسل</title>
+    <meta name="description" content="فروشگاه آنلاین پیکسل">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="pageLoader">
+<img src="image/pixel-logo.png" alt="PIXEL">
+    <h1>PIXEL</h1>
+    <p>در حال آماده‌سازی فروشگاه...</p>
+    <div class="loader-dots">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">
+<img src="image/pixel-logo.png" alt="PIXEL" class="logo-img">
+</a>
+
+        <div class="search-box">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="چی می‌خوای پیدا کنی؟"
+            >
+            <button id="searchBtn" type="button">جستجو</button>
+        </div>
+
+        <!-- Bottom Navigation -->
+
+    </header>
+
+    <!-- Main -->
+   <main>
+<!-- صفحه اصلی -->
+<section id="homePage">
+
+    <section class="hero">
+        <p class="hero-tag">به دنیای پیکسل خوش اومدی</p>
+        <h1>چیزی که دنبالش بودی،<br>اینجاست.</h1>
+        <p>محصولاتت رو پیدا کن و با چند کلیک سفارش بده.</p>
+        
+    </section>
+
+    <!-- چرا پیکسل -->
+    <section class="why-pixel">
+        <div class="why-pixel-heading">
+            <span>WHY PIXEL?</span>
+            <h2>چرا <strong>PIXEL</strong>؟</h2>
+            <p>جزئیات کوچک، تفاوت‌های بزرگ می‌سازند.</p>
+        </div>
+
+        <div class="why-pixel-cards">
+
+            <div class="why-card">
+                <div class="why-icon">✦</div>
+                <h3>چاپ باکیفیت</h3>
+                <p>توجه به کیفیت چاپ و جزئیات محصولات</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">▤</div>
+                <h3>تنوع محصولات</h3>
+                <p>محصولات متنوع آموزشی برای نیازهای مختلف</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28"
+                         fill="none" stroke="currentColor"
+                         stroke-width="1.8" stroke-linecap="round"
+                         stroke-linejoin="round">
+                        <path d="M3 3h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L22 7H6"/>
+                        <circle cx="10" cy="20" r="1"/>
+                        <circle cx="18" cy="20" r="1"/>
+                    </svg>
+                </div>
+                <h3>سفارش آسان</h3>
+                <p>انتخاب محصولات و ثبت سفارش راحت</p>
+            </div>
+
+        </div>
+    </section>
+
+</section>
+
+<!-- صفحه محصولات -->
+<section class="products-section" id="productsPage" hidden>
+
+
+        <div class="section-decoration">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <div class="size-filter">
+        <select id="sizeSelect">
+            <option value="" disabled selected>انتخاب ابعاد محصول</option>
+            <option value="all">همه ابعاد</option>
+            <option value="50x70">50x70 یک رو چاپ</option>
+            <option value="50x70-uv">50x70 یووی‌دار (UV)</option>
+            <option value="21x29">21x29 دورو چاپ وایت بردی </option>
+            <option value="30x42">30x42 دو رو چاپ </option>
+            <option value="other">سایر محصولات</option>
+        </select>
+    </div>
+
+    <div class="products-grid" id="productsGrid"></div>
+    <p id="emptyMessage" hidden>محصولی پیدا نشد!</p>
+
+</section>
+<!-- درباره ما -->
+<section class="about-section" id="about" hidden>
+    <div class="about-content">
+        <span class="section-eyebrow">ABOUT PIXEL</span>
+        <h2>داستان پیکسل ✨</h2>
+
+        <p>
+            پیکسل حاصل سال‌ها تجربه و فعالیت در بازار لوازم‌التحریر و محصولات چاپی است.
+        </p>
+
+        <p>
+            ما در پیکسل بیشتر از هر چیز روی طراحی و چاپ پوسترهای آموزشی و کاربردی تمرکز داریم؛ محصولاتی که با هدف یادگیری آسان‌تر و جذاب‌تر طراحی شده‌اند.
+        </p>
+
+        <p>
+            در کنار پوسترها، مجموعه‌ای از فلش‌کارت‌ها و استیکرهای متنوع را نیز ارائه می‌کنیم تا برای آموزش، خلاقیت و استفاده روزمره انتخاب‌های بیشتری داشته باشید.
+        </p>
+
+        <p>
+            هدف ما ساده است: ارائه محصولاتی کاربردی، باکیفیت و متنوع، با تکیه بر تجربه و توجه به جزئیات.
+        </p>
+
+        <h3>به خانواده پیکسل خوش آمدید 💙</h3>
+    </div>
+</section>
+    <!-- سبد خرید -->
+<section class="cart-panel" id="cartPanel" hidden>
+
+    <div class="cart-heading">
+        <div>
+           
+            <h2>سبد خرید من </h2>
+           
+        </div>
+
+        <button id="closeCart" type="button">✕ بازگشت</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+<!-- فرم مشخصات مشتری -->
+<div id="customerOrderForm" hidden>
+    <h3>مشخصات سفارش‌دهنده</h3>
+
+    <label for="customerName">نام و نام خانوادگی</label>
+    <input
+        type="text"
+        id="customerName"
+        placeholder="نام خود را وارد کنید"
+        required
+    >
+
+    <label for="customerPhone">شماره تماس</label>
+    <input
+        type="tel"
+        id="customerPhone"
+        placeholder="مثلاً 09123456789"
+        maxlength="11"
+        required
+    >
+
+    <p>روش ارسال سفارش را انتخاب کنید:</p>
+
+    <button type="button" id="sendWhatsApp">
+        ارسال در واتساپ
+    </button>
+
+    <button type="button" id="sendTelegram">
+        ارسال در تلگرام
+    </button>
+
+
+</div>
+
+    <div class="cart-footer">
+        <p>مجموع مبلغ:</p>
+        <strong id="cartTotal">۰ ریال</strong>
+        <button id="checkoutBtn" type="button">
+            ادامه و ثبت سفارش
+        </button>
+    </div>
+
+</section>
+
+</main>
+    <footer class="footer">
+        <p>© Pixel Shop — ساخته‌شده با عشق به جزئیات.</p>
+    </footer>
+<nav class="bottom-nav">
+    <a href="#homePage" class="nav-item active">
+        <span>⌂</span>
+        <small>صفحه اصلی</small>
+    </a>
+
+    <a href="#productsPage" class="nav-item">
+        <span>▦</span>
+        <small>محصولات ما</small>
+    </a>
+
+    <button class="nav-item" id="bottomCart" type="button">
+        <span>🛒 <b id="bottomCartCount">۰</b></span>
+        <small>سبد خرید</small>
+    </button>
+
+    <button class="nav-item" id="ordersBtn" type="button">
+        <span>▤</span>
+        <small>سفارشات</small>
+    </button>
+
+    <a href="#about" class="nav-item">
+        <span>ⓘ</span>
+        <small>درباره ما</small>
+    </a>
+</nav>
+<div id="imageModal" class="image-modal">
+    <span id="closeModal" class="close-modal">&times;</span>
+    <img id="modalImage" src="" alt="تصویر بزرگ محصول">
+</div>
+    <script src="app.js"></script>
+    <script>
+window.addEventListener("load", function () {
+    setTimeout(function () {
+        document.getElementById("pageLoader")
+            ?.classList.add("loader-hidden");
+    }, 3000);
+});
+</script>
+</body>
+</html>
