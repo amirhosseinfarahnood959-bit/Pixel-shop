@@ -50,7 +50,7 @@ const products = [
     {
     name: "ضرب تمرینی ستونی",
     price: 900000,
-    image: "image/Product-5.jpg",
+    image: "image/product-5.jpg",
     description: "سایز70×50  | چاپ UV",
     size: "50x70-uv"
 },
@@ -64,14 +64,14 @@ const products = [
 {
     name: "ضرب تمرینی مربعی",
     price: 900000,
-    image: "image/Product-7.jpg",
+    image: "image/product-7.jpg",
     description: "سایز70×50  | چاپ UV",
     size: "50x70-uv"
 },
 {
     name: "آموزش زمان و ساعت",
     price: 900000,
-    image: "image/Product-8.jpg",
+    image: "image/product-8.jpg",
     description: "سایز70×50  | چاپ UV",
     size: "50x70-uv"
 },
