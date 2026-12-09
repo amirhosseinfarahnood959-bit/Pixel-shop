@@ -306,9 +306,9 @@ const products = [
 ];
 products.forEach(product => {
     product.image = product.image
-        .replace(/^image\//, "")
-        .replace(/^Product-/, "product-")
-        .replace(/^product\.43\.jpg$/, "product-43.jpg");
+        .replace("image/", "")
+        .replace("Product-", "product-")
+        .replace("product.43.jpg", "product-43.jpg");
 });
 if (productsGrid) {
     productsGrid.innerHTML = products.map((product, index) => `
