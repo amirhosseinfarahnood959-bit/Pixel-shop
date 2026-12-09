@@ -78,7 +78,7 @@ const products = [
 {
     name: "برنامه هفتگی",
     price: 900000,
-    image: "image/Product-9.jpg",
+    image: "image/product-9.jpg",
     description: "سایز70×50  | چاپ UV",
     size: "50x70-uv"
 },
